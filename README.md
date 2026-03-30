@@ -141,19 +141,4 @@ python -m uvicorn app.main:app --reload --port 8001
 - Enter your email in the `username` field.
 - Enter your password in the `password` field.
 
-## Current Limitations
 
-- Uses SQLite for local development
-- Payment is mocked
-- No automated tests yet
-- No admin role separation yet
-- Database schema updates are basic and not full migrations
-
-## Future Improvements
-
-- Add automated tests
-- Add admin roles for product and inventory management
-- Use Alembic migrations
-- Improve validation and error handling
-- Store order item details separately
-- Move secrets to environment variables
